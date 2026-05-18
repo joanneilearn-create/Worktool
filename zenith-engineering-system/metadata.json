@@ -1,0 +1,11 @@
+{
+  "name": "Zenith Engineering System",
+  "description": "A high-precision LifeOS and R&D sanctuary for hardware engineers, combining deep work focus, technical debugging, and holistic vitality tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

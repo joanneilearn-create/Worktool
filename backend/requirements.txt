@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pydantic
+google-genai
+python-dotenv
+psutil
+pytest
+pytest-asyncio
+httpx
